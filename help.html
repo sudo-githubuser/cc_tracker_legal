@@ -63,7 +63,7 @@
                 Everything the app can do, in the order you are likely to need it. Nothing here requires a
                 connection, an account or a sign-in — every step happens on your phone.
             </p>
-            <p class="last-updated">Cracker 1.0.0 · Last updated 6 September 2026</p>
+            <p class="last-updated">Last updated 30 November 2026</p>
         </header>
 
         <nav class="toc" aria-label="Contents">
@@ -89,7 +89,7 @@
                 <li><strong>Cards</strong> — one face per card, with its cycle, outstanding, limit used and reward rules. Add, edit, archive and restore cards here.</li>
                 <li><strong>Rewards</strong> — points by card and programme, what is about to expire, and the way through to <strong>Redemptions</strong>.</li>
                 <li><strong>Analysis</strong> — the six lenses, with a financial-year stepper at the top and a table view behind every chart.</li>
-                <li><strong>The + button</strong> — log a transaction, or import a statement.</li>
+                <li><strong>The + button</strong> — log a transaction, or add a card.</li>
             </ul>
         </section>
 
@@ -111,11 +111,13 @@
                 </li>
                 <li>
                     <strong>Describe how the card earns</strong>
-                    <p>On the card, open the rule editor. Set the base rate, then add accelerators for the
+                    <p>Open the card, tap <strong>Edit</strong>, and open the rule editor. Set the base rate, then add accelerators for the
                     categories the card pays extra on, any monthly cap on those accelerators, and any
-                    milestone thresholds. If the card charges an annual fee, enter it with its waiver
-                    condition — Cracker will forecast whether you are on track to clear it and what per day
-                    it now takes.</p>
+                    milestone thresholds — a milestone's bonus joins your points on the day your spend
+                    reaches it. A welcome bonus or a promotion the rules cannot describe goes in under
+                    <strong>Rewards → Milestones and bonuses</strong>. If the card charges an annual fee,
+                    enter it with its waiver condition — Cracker will forecast whether you are on track to
+                    clear it and what per day it now takes.</p>
                 </li>
                 <li>
                     <strong>Put some spend in</strong>
@@ -145,15 +147,17 @@
             <ol class="steps">
                 <li>
                     <strong>Pick the PDF</strong>
-                    <p>Home → <strong>Import statement</strong>, or the <strong>+</strong> button → Import a
-                    statement. Choose the file your bank emailed you. The file is hashed first: if that exact
-                    statement has been imported before, the app refuses rather than silently doubling every row.</p>
+                    <p>Home → <strong>Import statement</strong>, or <strong>Cards → Import a
+                    statement</strong>. Choose the file your bank emailed you — or up to 20 at once, a year of one card
+                    or a month of all of them. Each file is hashed first: if that exact statement has been
+                    imported before, the app refuses rather than silently doubling every row.</p>
                 </li>
                 <li>
                     <strong>It unlocks the file</strong>
                     <p>The app tries, in order: the rule that worked for this bank last time, then passwords
-                    derived from your details and the card digits, then a password you type. The password
-                    itself is never stored — only which rule opened the file.</p>
+                    derived from your details and the card digits, then a password you type. A password you
+                    type is tried on every other locked file you picked too, and forgotten when you leave the
+                    screen. The password itself is never stored — only which rule opened the file.</p>
                 </li>
                 <li>
                     <strong>It reads and reconciles</strong>
@@ -166,7 +170,10 @@
                     <strong>You review before anything is saved</strong>
                     <p>Every row arrives staged, with a category and a confidence, and duplicates flagged
                     rather than merged. Fix a category, clear a flag, drop a row. <strong>Nothing touches the
-                    ledger until you commit.</strong></p>
+                    ledger until you commit.</strong> With several files, each gets one line and its verdict:
+                    the ones that balance and match a card can be added together, oldest first, each checked
+                    against what the one before it added; any other opens into the same review a single file
+                    gets.</p>
                 </li>
                 <li>
                     <strong>Undo is whole-statement</strong>
@@ -176,7 +183,7 @@
             </ol>
 
             <div class="callout callout-info">
-                <p><strong>Supported issuers:</strong> HDFC, Axis, ICICI, IndusInd, HSBC and Bank of Baroda.
+                <p><strong>Supported issuers:</strong> HDFC, Axis, ICICI, IndusInd, HSBC, Bank of Baroda, Punjab National Bank, SBI Card, CSB Bank, AU Small Finance Bank and American Express.
                 A statement from another bank, or a scanned statement with no text layer in it, cannot be
                 parsed — the app says so plainly rather than guessing, and those transactions can be
                 logged by hand.</p>
@@ -268,6 +275,11 @@
                 <span class="mono">Settings → Backup and restore</span> writes one encrypted file,
                 openable only with a passphrase you choose, to a location you pick. It is the only route
                 back from a lost or reset phone. Restore reads that file into a fresh install.
+            </p>
+            <p>
+                Restore checks the file before anything on the phone changes, and says which it is if
+                it cannot go ahead: a wrong passphrase, a damaged file, or a file that is not a Cracker
+                backup. While it runs it shows how long is left — keep the app open until it finishes.
             </p>
             <p>
                 <strong>Nobody else holds this file and nobody can reset its passphrase.</strong> Store
@@ -395,7 +407,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <span class="last-updated">Cracker 1.0.0 · Last updated 6 September 2026</span>
+            <span class="last-updated">Last updated 30 November 2026</span>
             <span>Works entirely offline. Nothing leaves the phone.</span>
         </div>
     </footer>
