@@ -88,7 +88,7 @@
                 <li><strong>Home</strong> — what is due next, the year so far, and the card worth using right now. The header carries the theme switch, <strong>Settings</strong>, <strong>Activity</strong> and <strong>Import statement</strong>.</li>
                 <li><strong>Activity</strong> — every transaction, with what they come to. Search by merchant or by your own note, tap as many cards as you like, and use the button beside the search for dates, amounts, categories and kinds.</li>
                 <li><strong>Cards</strong> — one face per card, with its cycle, outstanding, limit used and reward rules. The switch at the top turns them into a short list you can sort by due date, amount owed, limit used or rewards. Add, edit, archive and restore cards here.</li>
-                <li><strong>Rewards</strong> — points by card and programme, what is about to expire, and the way through to <strong>Redemptions</strong>.</li>
+                <li><strong>Rewards</strong> — points by card and programme, whether each bank credited what it should, what is about to expire, and the way through to <strong>Redemptions</strong>.</li>
                 <li><strong>Analysis</strong> — the six lenses, with a financial-year stepper at the top and a table view behind every chart.</li>
                 <li><strong>The + button</strong> — log a transaction, or add a card.</li>
             </ul>
@@ -114,7 +114,8 @@
                     <strong>Describe how the card earns</strong>
                     <p>Open the card, tap <strong>Edit</strong>, and open the rule editor. Set the base rate, then add accelerators for the
                     categories the card pays extra on, any monthly cap on those accelerators, and any
-                    milestone thresholds — a milestone's bonus joins your points on the day your spend
+                    milestone thresholds. A rule can be for a category, for one shop or several with commas
+                    between them, or for weekends only. A milestone's bonus joins your points on the day your spend
                     reaches it. A welcome bonus or a promotion the rules cannot describe goes in under
                     <strong>Rewards → Milestones and bonuses</strong>. If the card charges an annual fee,
                     enter it with its waiver condition — Cracker will forecast whether you are on track to
@@ -177,6 +178,10 @@
                     gets.</p>
                 </li>
                 <li>
+                    <strong>It checks the points</strong>
+                    <p>Where the bank prints points beside each purchase, they are compared with the card's rules. If any earned less than expected the app says so, with a button to see which.</p>
+                </li>
+                <li>
                     <strong>Undo is whole-statement</strong>
                     <p>If a commit turns out wrong, remove that statement and every row it brought with it in
                     one action.</p>
@@ -211,6 +216,17 @@
             <p>
                 What you earned against what the best card <em>you already own</em> would have paid on the
                 same spend. It is not a comparison against cards you do not have. It is an estimate: your real purchases are replayed in order against the other cards you held at the time, within the caps, minimum amounts and monthly bands they had left. Milestones and fee waivers a different choice would have won or lost are not counted.
+            </p>
+
+            <h4>Checked against your statements</h4>
+            <p>
+                Rewards has a line for each card with a statement: did the bank credit what the card's rules say it should? Tap one for the reasons it did not, with the purchases behind each. A gap of a point or so is rounding and is left out.
+            </p>
+            <p>
+                Some reasons come with a fix, such as filing a petrol pump under Fuel or adding a weekend rate. You see what it would change before you save it, and points the bank printed or you typed are never altered. Where nothing on the card explains a gap, it is worth asking the bank.
+            </p>
+            <p>
+                HSBC, Punjab National Bank, SBI Card and some HDFC Bank cards print one total for each statement. For those only the totals are compared, and points can arrive a statement or two late. Axis, CSB Bank and American Express do not print what was earned, so their cards cannot be checked.
             </p>
 
             <h4>Limit used</h4>
