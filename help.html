@@ -63,7 +63,7 @@
                 Everything the app can do, in the order you are likely to need it. Nothing here requires a
                 connection, an account or a sign-in — every step happens on your phone.
             </p>
-            <p class="last-updated">Last updated 23 December 2026</p>
+            <p class="last-updated">Last updated 24 December 2026</p>
         </header>
 
         <nav class="toc" aria-label="Contents">
@@ -73,7 +73,7 @@
                 <li><a href="#s2">Getting started</a></li>
                 <li><a href="#s3">Importing a statement</a></li>
                 <li><a href="#s4">Reading the numbers</a></li>
-                <li><a href="#s5">Reminders</a></li>
+                <li><a href="#s5">Reminders and widgets</a></li>
                 <li><a href="#s6">Protecting it</a></li>
                 <li><a href="#s7">Backups, exports and erasure</a></li>
                 <li><a href="#s8">Housekeeping</a></li>
@@ -102,6 +102,7 @@
                     <strong>Read the four chapters, or skip them</strong>
                     <p>The introduction on first run asks for nothing and can be left from the first frame.
                     To read it again later: <span class="mono">Settings → Read the introduction again</span>.</p>
+                    <p>The last chapter, and <span class="mono">Settings → See the demo</span>, open the app filled with sample data: three invented cards and their spending. Your own ledger is closed while it is open, and nothing you do in the demo is kept.</p>
                 </li>
                 <li>
                     <strong>Add your first card</strong>
@@ -148,7 +149,7 @@
 
             <ol class="steps">
                 <li>
-                    <strong>Pick the PDF</strong>
+                    <strong>Pick the file</strong>
                     <p>Home → <strong>Import statement</strong>, or <strong>Cards → Import a
                     statement</strong>. Choose the file your bank emailed you — or up to 20 at once, a year of one card
                     or a month of all of them. Each file is hashed first: if that exact statement has been
@@ -188,11 +189,19 @@
                 </li>
             </ol>
 
+            <h3>A CSV instead of a PDF</h3>
+            <p>
+                If your bank offers a CSV, pick it the same way. The first time, the app asks which column has the date, the shop and the amount, with its best guess filled in for you to check. The next file laid out the same way is read without asking.
+            </p>
+            <p>
+                The rows then go through the same review. A CSV has no totals from the bank to check against, and often does not say which card it is for, so look the rows over and choose the card. It adds transactions, not a bill: what you owe still comes from the PDF, or from the card's own dates.
+            </p>
+
             <div class="callout callout-info">
                 <p><strong>Supported issuers:</strong> HDFC, Axis, ICICI, IndusInd, HSBC, Bank of Baroda, Punjab National Bank, SBI Card, CSB Bank, AU Small Finance Bank and American Express.
                 A statement from another bank, or a scanned statement with no text layer in it, cannot be
-                parsed — the app says so plainly rather than guessing, and those transactions can be
-                logged by hand.</p>
+                parsed — the app says so plainly rather than guessing, and those transactions can come in
+                as a CSV or be logged by hand.</p>
             </div>
         </section>
 
@@ -307,6 +316,22 @@
                 Open the purchase in Activity and tap <strong>Expecting a refund?</strong> Activity lists it at the top until a refund of that amount comes from the same shop to the same card. If the bank gives the shop another name, tap the purchase in that list and choose <strong>It has arrived</strong>.
             </p>
 
+            <h4>Card benefits</h4>
+            <p>
+                Under Benefits on the card's page, add what the card gives you besides points, such as lounge visits or vouchers: how many, and whether that is for each month, quarter or year. Tap <strong>Use one</strong> when you use one, and the page shows how many are left and until when.
+            </p>
+            <p>
+                Months and quarters are the calendar's. A year is the card's own, from the date in its fee details, or January to December where there is none.
+            </p>
+
+            <h4>Tags</h4>
+            <p>
+                Add tags to a transaction when you log or edit it, for what a category cannot say: a trip, an event, who it was for. A transaction can have any number.
+            </p>
+            <p>
+                The button beside the search in Activity then shows only the rows with a tag, and what they come to. The CSV export has them in its last column.
+            </p>
+
             <h4>Interest-free run</h4>
             <p>
                 In the Cycles lens: how long a purchase made <em>today</em> would go before it must be
@@ -316,7 +341,7 @@
         </section>
 
         <section class="section-block" id="s5">
-            <h2>Reminders</h2>
+            <h2>Reminders and widgets</h2>
             <h3>Payment due reminders</h3>
             <p>
                 <span class="mono">Settings → Reminders</span>. Off by default. Choose how many days
@@ -329,6 +354,14 @@
                 an hour of its slot is doing its job. If reminders stop arriving after a reboot or a
                 battery-optimisation change, open the app once and switch them off and on again to
                 reschedule.
+            </p>
+
+            <h3>On your home screen</h3>
+            <p>
+                Hold an empty part of your home screen, choose Widgets and find Cracker. <strong>Next bill</strong> shows the nearest bill you have not marked paid. <strong>Log a transaction</strong> opens the app on a new one.
+            </p>
+            <p>
+                Open the app once after adding Next bill, to fill it in. While the app lock is on it leaves out the amount, and both ask for your fingerprint before the app opens.
             </p>
         </section>
 
@@ -401,7 +434,7 @@
             <h2>Housekeeping</h2>
             <ul>
                 <li><strong>Categories</strong> — rename, recolour, add your own. Category drives the reward rules and the waiver forecast, so it is worth having the right ones.</li>
-                <li><strong>People</strong> — cards can belong to different people in the same household. It is a grouping inside this install; there is no login and no server behind it.</li>
+                <li><strong>People</strong> — cards can belong to different people in the same household. Once there is more than one, their names are at the top of Home, Activity and Analysis: tap a name for that person's cards alone, or Everyone. It is a grouping inside this install; there is no login and no server behind it.</li>
                 <li><strong>Archived cards</strong> — a closed card keeps its history, stops cluttering the tabs, and can be brought back.</li>
                 <li><strong>Theme</strong> — light, dark, or whatever the phone is doing.</li>
             </ul>
@@ -499,7 +532,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <span class="last-updated">Last updated 23 December 2026</span>
+            <span class="last-updated">Last updated 24 December 2026</span>
             <span>Works entirely offline. Nothing leaves the phone.</span>
         </div>
     </footer>
