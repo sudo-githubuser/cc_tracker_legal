@@ -111,7 +111,7 @@
                     <div class="faq-answer">
                         <p>Only to build the password on your bank's statement PDF, which is derived from exactly
                         those details. They are stored in Keystore-backed secure storage rather than in the
-                        database, are masked when shown back to you, and the passwords built from them are never
+                        database, are never shown back to you, and the passwords built from them are never
                         saved. If you never import a statement, you never need to enter them.</p>
                     </div>
                 </details>
@@ -165,9 +165,10 @@
                     <div class="faq-answer">
                         <p>The usual cause is a mismatch between what you entered in
                         <span class="mono">Settings → Your details</span> and what the bank actually holds — a
-                        middle name, a differently ordered date of birth. Correct it and try again, or type the
-                        password directly when the app asks. Only the rule that worked is remembered; the
-                        password never is.</p>
+                        middle name, a differently ordered date of birth. Some banks also use more of the card
+                        number than a statement prints: HSBC takes the last six digits, and the locked screen
+                        says so when they are missing. Correct it and try again, or type the password directly
+                        when the app asks. Only the rule that worked is remembered; the password never is.</p>
                     </div>
                 </details>
 
@@ -192,10 +193,32 @@
                 <details class="faq-item" id="q-no-point-value">
                     <summary>Why does the app not show a rupee value for my points?</summary>
                     <div class="faq-answer">
-                        <p>Because it has no evidence yet. That figure is blended from your own redemptions after
-                        fees and taxes, weighted by points. Log one redemption and it appears. The app will not
-                        substitute a published or assumed rate — the gap between the assumed rate and your real
-                        one is the entire point of the app.</p>
+                        <p>Because the card has none set. Open the card, tap <strong>Edit</strong> and enter
+                        <strong>₹ per point</strong>. A few cards from the built-in list come with one, which you
+                        can change. It is used until you log a redemption for that programme; from then on the
+                        value is what your redemptions returned after fees and taxes, weighted by points.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" id="q-newer-statement">
+                    <summary>Why does a card say it needs a newer statement?</summary>
+                    <div class="faq-answer">
+                        <p>Nothing newer has been imported or logged for it in two months, so the app cannot tell
+                        what is owed now. It stops calling the last bill due, sends no reminder for it, and lists
+                        the card under <strong>What you owe</strong>. Import the latest statement and the bill is
+                        up to date again. <span class="mono">Settings → Old bills</span> changes the two months,
+                        or keeps old bills showing.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" id="q-no-reminder">
+                    <summary>I turned reminders on. Why did none come?</summary>
+                    <div class="faq-answer">
+                        <p>A reminder comes at about ten in the morning, on the day you chose and again on the due
+                        date, for each bill still to pay. A bill marked paid, one already past its date, or one
+                        too old to show as due has none. To check the phone lets them through, use
+                        <span class="mono">Settings → Reminders → Send a test reminder</span>; it arrives in a
+                        minute or a few.</p>
                     </div>
                 </details>
 
@@ -398,7 +421,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <span class="last-updated">Last updated 24 December 2026</span>
+            <span class="last-updated">Last updated 27 December 2026</span>
             <span>Works entirely offline. Nothing leaves the phone.</span>
         </div>
     </footer>

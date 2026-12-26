@@ -63,7 +63,7 @@
                 Everything the app can do, in the order you are likely to need it. Nothing here requires a
                 connection, an account or a sign-in — every step happens on your phone.
             </p>
-            <p class="last-updated">Last updated 24 December 2026</p>
+            <p class="last-updated">Last updated 27 December 2026</p>
         </header>
 
         <nav class="toc" aria-label="Contents">
@@ -83,7 +83,7 @@
 
         <section class="section-block" id="s1">
             <h2>Finding your way around</h2>
-            <h3>The four tabs and the button between them</h3>
+            <h3>The four tabs and the button beside them</h3>
             <ul>
                 <li><strong>Home</strong> — what is due next, the year so far, and the card worth using right now. The header carries the theme switch, <strong>Settings</strong>, <strong>Activity</strong> and <strong>Import statement</strong>.</li>
                 <li><strong>Activity</strong> — every transaction, with what they come to. Search by merchant or by your own note, tap as many cards as you like, and use the button beside the search for dates, amounts, categories and kinds.</li>
@@ -106,8 +106,10 @@
                 </li>
                 <li>
                     <strong>Add your first card</strong>
-                    <p>Go to <strong>Cards → Add a card</strong>. Give it a name, the last four digits, the
-                    network and issuer, the credit limit, the statement close day and the payment due day.
+                    <p>Go to <strong>Cards → Add a card</strong>. <strong>Find my card</strong> fills in the
+                    rates, fee, waiver and exclusions for a card it knows; where it has no fee or point value
+                    on record it says so, and you enter it. Then give the last four digits, the credit limit,
+                    the statement close day and the payment due day.
                     The close and due days are what drive the cycle view, the outstanding figure and the
                     reminders, so they are worth getting right off a statement rather than from memory.</p>
                 </li>
@@ -142,7 +144,7 @@
             <p>
                 Fill in <span class="mono">Settings → Your details</span> — name, date of birth, and card digits
                 if your bank's password uses them. These are what the app builds statement passwords from.
-                They are stored in Keystore-backed secure storage, are never shown back to you in full,
+                They are stored in Keystore-backed secure storage, are never shown back to you,
                 and never leave the phone. Without them, a locked statement stays locked and you will
                 have to type the password yourself.
             </p>
@@ -158,8 +160,9 @@
                 <li>
                     <strong>It unlocks the file</strong>
                     <p>The app tries, in order: the rule that worked for this bank last time, then passwords
-                    derived from your details and the card digits, then a password you type. A password you
-                    type is tried on every other locked file you picked too, and forgotten when you leave the
+                    derived from your details and the card digits, then a password you type. If a bank uses more
+                    card digits than a statement prints, as HSBC does, the screen says how that password is made up. A
+                    password you type is tried on every other locked file you picked too, and forgotten when you leave the
                     screen. The password itself is never stored — only which rule opened the file.</p>
                 </li>
                 <li>
@@ -211,8 +214,10 @@
             <h4>Realized value per point</h4>
             <p>
                 Blended from your own redemptions, weighted by points, after booking fees and taxes. It
-                appears once you have logged at least one redemption for that programme. Until then the
-                app will not put a rupee value on a balance it has no evidence for.
+                appears once you have logged at least one redemption for that programme. Until then points
+                are valued at the <strong>₹ per point</strong> you enter under <strong>Edit</strong> on the
+                card. With neither, they are counted but have no rupee value, and Home says
+                <em>no point value set</em>.
             </p>
 
             <h4>Expiry runway</h4>
@@ -345,8 +350,10 @@
             <h3>Payment due reminders</h3>
             <p>
                 <span class="mono">Settings → Reminders</span>. Off by default. Choose how many days
-                before the due date the first reminder lands and whether a second one follows. Android
-                will ask for notification permission at the moment you switch this on, never at launch.
+                before the due date the first reminder lands; a second always comes on the due date
+                itself, both at about ten in the morning. Android will ask for notification permission at
+                the moment you switch this on, never at launch. <strong>Send a test reminder</strong> shows
+                that they get through.
             </p>
             <p>
                 Reminders are scheduled, fired and cancelled entirely on the phone — a local notification
@@ -486,8 +493,11 @@
 
             <h4>Reminders are not arriving</h4>
             <p>
-                Confirm notification permission is granted for Cracker in Android settings, then toggle
-                reminders off and on in the app to reschedule.
+                Confirm notification permission is granted for Cracker in Android settings, then use
+                <span class="mono">Settings → Reminders → Send a test reminder</span>. If that comes, check
+                that the bill is still listed as due: one marked paid, or with nothing newer on file for the
+                time set under Old bills, has no reminder. If it does not come, switch reminders off and on
+                again.
             </p>
 
             <div class="callout">
@@ -544,7 +554,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <span class="last-updated">Last updated 24 December 2026</span>
+            <span class="last-updated">Last updated 27 December 2026</span>
             <span>Works entirely offline. Nothing leaves the phone.</span>
         </div>
     </footer>
